@@ -54,4 +54,4 @@ Durante o desenvolvimento, trabalhei com conceitos importantes de Business Intel
 
 ## Observação sobre os dados
 
-Este reposit
+Este repositório apresenta a estrutura e os conhecimentos aplicados no projeto. Por se tratar de uma solução desenvolvida em ambiente corporativo, os dados originais e as informações internas da empresa não são disponibilizados publicamente.
